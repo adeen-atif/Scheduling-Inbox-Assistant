@@ -1,0 +1,636 @@
+{
+  "reader": "openai",
+  "model": "gpt-4.1-mini",
+  "cost_usd": 0.005204,
+  "readings": {
+    "1": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "reschedule",
+          "session_ids": [
+            "SES-101"
+          ],
+          "session_text": "my class today at 10",
+          "new_time": {
+            "date": "2026-12-15",
+            "time": "10:00",
+            "window_start": null,
+            "window_end": null,
+            "different_day": true
+          },
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": "granddaughter is sick",
+      "reason_category": "illness_or_family_emergency",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "I have to cancel my class today at 10, my granddaughter is sick... Could we do next Tuesday at 10 instead?",
+      "_usage": {
+        "input_tokens": 853,
+        "output_tokens": 141,
+        "cost_usd": 0.000567
+      }
+    },
+    "2": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "reschedule",
+          "session_ids": [
+            "SES-201"
+          ],
+          "session_text": "my Monday class",
+          "new_time": {
+            "date": "2026-12-17",
+            "time": "10:00",
+            "window_start": null,
+            "window_end": null,
+            "different_day": true
+          },
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "please move my Monday class to Thursday at 10 AM",
+      "_usage": {
+        "input_tokens": 832,
+        "output_tokens": 115,
+        "cost_usd": 0.000517
+      }
+    },
+    "3": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "cancel",
+          "session_ids": [
+            "SES-301"
+          ],
+          "session_text": "Friday's class",
+          "new_time": null,
+          "question": null,
+          "only_one_of_couple_attending": false
+        },
+        {
+          "kind": "sales_inquiry",
+          "session_ids": [],
+          "session_text": null,
+          "new_time": null,
+          "question": "My husband and I are thinking about an immersion in Oaxaca in March. What would that look like, and how much?",
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "es",
+      "says_this_is_last_class": true,
+      "evidence": "Tomorrow's... sorry, Friday's class is my last one and I've loved every minute with Andrés. My husband and I are thinking about an immersion in Oaxaca in March. What would that look like, and how much?",
+      "_usage": {
+        "input_tokens": 826,
+        "output_tokens": 176,
+        "cost_usd": 0.000612
+      }
+    },
+    "4": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "cancel",
+          "session_ids": [
+            "SES-401",
+            "SES-402"
+          ],
+          "session_text": "all my classes for the next two weeks",
+          "new_time": null,
+          "question": null,
+          "only_one_of_couple_attending": false
+        },
+        {
+          "kind": "question_credits_left",
+          "session_ids": [],
+          "session_text": null,
+          "new_time": null,
+          "question": "how many classes I have left?",
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": "travelling December 14 to 27",
+      "reason_category": "travel",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "Please cancel all my classes for the next two weeks. I'm travelling December 14 to 27. Also, can you remind me how many classes I have left?",
+      "_usage": {
+        "input_tokens": 845,
+        "output_tokens": 165,
+        "cost_usd": 0.000602
+      }
+    },
+    "5": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "reschedule",
+          "session_ids": [
+            "SES-501"
+          ],
+          "session_text": "mi clase del martes a las 4",
+          "new_time": {
+            "date": null,
+            "time": null,
+            "window_start": "2026-12-14",
+            "window_end": "2026-12-20",
+            "different_day": true
+          },
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "es",
+      "says_this_is_last_class": false,
+      "evidence": "podemos cambiar mi clase del martes a las 4 a otro día la próxima semana",
+      "_usage": {
+        "input_tokens": 803,
+        "output_tokens": 129,
+        "cost_usd": 0.000528
+      }
+    },
+    "6": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "question_other",
+          "session_ids": [
+            "SES-601"
+          ],
+          "session_text": "next Thursday's class",
+          "new_time": null,
+          "question": "Can I still go on my own, and does it still use one of our credits?",
+          "only_one_of_couple_attending": true
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "Tom can't make next Thursday's class but I can. Can I still go on my own, and does it still use one of our credits?",
+      "_usage": {
+        "input_tokens": 810,
+        "output_tokens": 123,
+        "cost_usd": 0.000521
+      }
+    },
+    "7": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "reschedule",
+          "session_ids": [],
+          "session_text": "my class on the 15th",
+          "new_time": {
+            "date": "2026-12-15",
+            "time": null,
+            "window_start": null,
+            "window_end": null,
+            "different_day": false
+          },
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "I'd like to reschedule my class on the 15th",
+      "_usage": {
+        "input_tokens": 758,
+        "output_tokens": 114,
+        "cost_usd": 0.000486
+      }
+    },
+    "8": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "withdraw_earlier_request",
+          "session_ids": [
+            "SES-101"
+          ],
+          "session_text": "class today",
+          "new_time": null,
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "none",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "Never mind! ... I'll be in class today.",
+      "_usage": {
+        "input_tokens": 832,
+        "output_tokens": 88,
+        "cost_usd": 0.000474
+      }
+    },
+    "9": {
+      "is_auto_reply": false,
+      "requests": [
+        {
+          "kind": "refund_request",
+          "session_ids": [],
+          "session_text": "the Zoom link last Wednesday didn't work",
+          "new_time": null,
+          "question": null,
+          "only_one_of_couple_attending": false
+        }
+      ],
+      "reason": null,
+      "reason_category": "tech_problem",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "the Zoom link last Wednesday didn't work and I sat there for 15 minutes. I'd like that class credited back.",
+      "_usage": {
+        "input_tokens": 835,
+        "output_tokens": 100,
+        "cost_usd": 0.000494
+      }
+    },
+    "10": {
+      "is_auto_reply": true,
+      "requests": [],
+      "reason": null,
+      "reason_category": "none",
+      "language": "en",
+      "says_this_is_last_class": false,
+      "evidence": "Automatic reply: I'm out of the office until December 14 with limited access to email.",
+      "_usage": {
+        "input_tokens": 795,
+        "output_tokens": 54,
+        "cost_usd": 0.000404
+      }
+    }
+  },
+  "cards": [
+    {
+      "email_id": 1,
+      "received": "2026-12-10 07:40:00-05:00",
+      "sender": "linda.moore@example.com",
+      "body": "Hi Paula, I'm so sorry but I have to cancel my class today at 10, my granddaughter is sick and I need to pick her up from school. Could we do next Tuesday at 10 instead? Thank you, Linda",
+      "student": "Linda Moore (STU-01)",
+      "match": "exact email match",
+      "intent": [
+        "Reschedule"
+      ],
+      "sessions": [
+        "Thu Dec 10, 10:00 AM with Andrés (SES-101)"
+      ],
+      "notice": [
+        "Thu Dec 10, 10:00 AM: 2 h 20 min from when the email arrived"
+      ],
+      "rules": [
+        "Reschedule with under 24 h notice: treated as a late cancellation (credit used)"
+      ],
+      "change": [
+        "Superseded by #8: do NOT act on this email."
+      ],
+      "credits": "3 (no change)",
+      "reschedules": "1 (no change)",
+      "paula_decides": [],
+      "route_to": [],
+      "watch": [
+        "Requested Tue Dec 15, 10:00 AM is already booked for this student (SES-102)",
+        "Same sender as #1, #8: read together"
+      ],
+      "status": "superseded",
+      "language": "en",
+      "evidence": "I have to cancel my class today at 10, my granddaughter is sick... Could we do next Tuesday at 10 instead?"
+    },
+    {
+      "email_id": 2,
+      "received": "2026-12-09 16:15:00-05:00",
+      "sender": "gfischer@example.com",
+      "body": "Paula, please move my Monday class to Thursday at 10 AM if Camila has it. Thanks. Gary",
+      "student": "Gary Fischer (STU-02)",
+      "match": "exact email match",
+      "intent": [
+        "Reschedule"
+      ],
+      "sessions": [
+        "Mon Dec 14, 2:00 PM with Camila (SES-201)"
+      ],
+      "notice": [
+        "Mon Dec 14, 2:00 PM: 118 h from when the email arrived"
+      ],
+      "rules": [
+        "Reschedule with 24+ h notice: allowed, up to 2 per package",
+        "Used 2 of 2: over the limit",
+        "Requested slot Thu Dec 17, 10:00 AM is open with Camila"
+      ],
+      "change": [
+        "Move Mon Dec 14, 2:00 PM -> Thu Dec 17, 10:00 AM with Camila (SES-201)"
+      ],
+      "credits": "6 (no change)",
+      "reschedules": "2 -> 3",
+      "paula_decides": [
+        "Reschedule number 3 (policy max 2)",
+        "Slot conflict: Thu Dec 17, 10:00 AM with Camila"
+      ],
+      "route_to": [],
+      "watch": [
+        "Same sender as #2, #9: read together",
+        "Thu Dec 17, 10:00 AM with Camila is also wanted by #5. This email came first, so it gets the slot if approved."
+      ],
+      "status": "ready",
+      "language": "en",
+      "evidence": "please move my Monday class to Thursday at 10 AM"
+    },
+    {
+      "email_id": 3,
+      "received": "2026-12-09 18:02:00-05:00",
+      "sender": "susanp@example.com",
+      "body": "Hola Paula! Tomorrow's... sorry, Friday's class is my last one and I've loved every minute with Andrés. My husband and I are thinking about an immersion in Oaxaca in March. What would that look like, and how much? Gracias, Susan",
+      "student": "Susan Patel (STU-03)",
+      "match": "exact email match",
+      "intent": [
+        "Cancel",
+        "Sales inquiry"
+      ],
+      "sessions": [
+        "Fri Dec 11, 9:00 AM with Andrés (SES-301)"
+      ],
+      "notice": [
+        "Fri Dec 11, 9:00 AM: 38 h 58 min from when the email arrived"
+      ],
+      "rules": [
+        "Cancel with 24+ h notice: credit returned",
+        "Not a scheduling request"
+      ],
+      "change": [
+        "Cancel Fri Dec 11, 9:00 AM (SES-301); return 1 credit",
+        "No schedule change. Send the question to Sales team."
+      ],
+      "credits": "1 -> 2",
+      "reschedules": "0 (no change)",
+      "paula_decides": [
+        "Credit mismatch: check Zoho"
+      ],
+      "route_to": [
+        "Sales team"
+      ],
+      "watch": [
+        "Credit mismatch: student says their booked class is the last one, but Zoho shows 1 credit(s) left. Credits are taken at booking, so it should be 0."
+      ],
+      "status": "ready",
+      "language": "es",
+      "evidence": "Tomorrow's... sorry, Friday's class is my last one and I've loved every minute with Andrés. My husband and I are thinking about an immersion in Oaxaca in March. What would that look like, and how much?"
+    },
+    {
+      "email_id": 4,
+      "received": "2026-12-09 20:30:00-05:00",
+      "sender": "rklein@example.com",
+      "body": "Please cancel all my classes for the next two weeks. I'm travelling December 14 to 27. Also, can you remind me how many classes I have left? Best, Robert",
+      "student": "Robert Klein (STU-04)",
+      "match": "exact email match",
+      "intent": [
+        "Cancel",
+        "Asks how many classes are left"
+      ],
+      "sessions": [
+        "Wed Dec 16, 11:00 AM with Lucía (SES-401)",
+        "Wed Dec 23, 11:00 AM with Lucía (SES-402)"
+      ],
+      "notice": [
+        "Wed Dec 16, 11:00 AM: 158 h from when the email arrived",
+        "Wed Dec 23, 11:00 AM: 326 h from when the email arrived"
+      ],
+      "rules": [
+        "Cancel with 24+ h notice: credit returned",
+        "Question: classes left"
+      ],
+      "change": [
+        "Cancel Wed Dec 16, 11:00 AM (SES-401); return 1 credit",
+        "Cancel Wed Dec 23, 11:00 AM (SES-402); return 1 credit",
+        "Answer: 10 classes left after the changes above (check Zoho first; credits may be off)"
+      ],
+      "credits": "8 -> 10",
+      "reschedules": "0 (no change)",
+      "paula_decides": [],
+      "route_to": [],
+      "watch": [],
+      "status": "ready",
+      "language": "en",
+      "evidence": "Please cancel all my classes for the next two weeks. I'm travelling December 14 to 27. Also, can you remind me how many classes I have left?"
+    },
+    {
+      "email_id": 5,
+      "received": "2026-12-10 06:10:00-05:00",
+      "sender": "moneil@example.com",
+      "body": "Hola Paula, ¿podemos cambiar mi clase del martes a las 4 a otro día la próxima semana? Muchas gracias, Margaret",
+      "student": "Margaret O'Neil (STU-05)",
+      "match": "exact email match",
+      "intent": [
+        "Reschedule"
+      ],
+      "sessions": [
+        "Tue Dec 15, 4:00 PM with Camila (SES-501)"
+      ],
+      "notice": [
+        "Tue Dec 15, 4:00 PM: 130 h from when the email arrived"
+      ],
+      "rules": [
+        "Reschedule with 24+ h notice: allowed, up to 2 per package"
+      ],
+      "change": [
+        "Offer Camila's open slots: Mon Dec 14, 4:00 PM; Thu Dec 17, 10:00 AM"
+      ],
+      "credits": "12 (no change)",
+      "reschedules": "1 -> 2",
+      "paula_decides": [
+        "Student picks from the options: confirm before booking",
+        "Slot conflict: Thu Dec 17, 10:00 AM with Camila"
+      ],
+      "route_to": [],
+      "watch": [
+        "This is their last reschedule (2 of 2): mention it in the reply",
+        "Thu Dec 17, 10:00 AM with Camila is also wanted by #2, who emailed first. Offer it only if Paula doesn't give it to #2.",
+        "If Paula approves #2's move, Mon Dec 14, 2:00 PM with Camila also opens up and could be offered."
+      ],
+      "status": "ready",
+      "language": "es",
+      "evidence": "podemos cambiar mi clase del martes a las 4 a otro día la próxima semana"
+    },
+    {
+      "email_id": 6,
+      "received": "2026-12-10 06:45:00-05:00",
+      "sender": "hbrooks@example.com",
+      "body": "Hi Paula, Tom can't make next Thursday's class but I can. Can I still go on my own, and does it still use one of our credits? Helen",
+      "student": "Helen and Tom Brooks (STU-06)",
+      "match": "exact email match (shared couple address: check who wrote it)",
+      "intent": [
+        "Question"
+      ],
+      "sessions": [
+        "Thu Dec 17, 1:00 PM with Lucía (SES-601)"
+      ],
+      "notice": [],
+      "rules": [
+        "Not in the policy: couple package, one person attending"
+      ],
+      "change": [
+        "No schedule change. Paula answers whether it uses a credit."
+      ],
+      "credits": "5 (no change)",
+      "reschedules": "0 (no change)",
+      "paula_decides": [
+        "Couple package, one person attending (no written rule)"
+      ],
+      "route_to": [],
+      "watch": [
+        "Same sender as #6, #10: read together",
+        "Sender has an out-of-office reply on (#10): they may not see the answer until they're back"
+      ],
+      "status": "ready",
+      "language": "en",
+      "evidence": "Tom can't make next Thursday's class but I can. Can I still go on my own, and does it still use one of our credits?"
+    },
+    {
+      "email_id": 7,
+      "received": "2026-12-10 07:05:00-05:00",
+      "sender": "jim.walsh@example.net",
+      "body": "Hello, I'd like to reschedule my class on the 15th please. Jim",
+      "student": null,
+      "match": "NO CONFIDENT MATCH: address not on any student record",
+      "intent": [
+        "Reschedule"
+      ],
+      "sessions": [
+        "Student wrote: \"my class on the 15th\""
+      ],
+      "notice": [],
+      "rules": [
+        "No rule applied: sender not matched"
+      ],
+      "change": [
+        "No change. Don't match by name or class date. Ask the sender for their full name, the email on their account and the class time; or link the address yourself if you know them."
+      ],
+      "credits": "",
+      "reschedules": "",
+      "paula_decides": [
+        "Unknown sender: identify the student"
+      ],
+      "route_to": [],
+      "watch": [],
+      "status": "no_match",
+      "language": "en",
+      "evidence": "I'd like to reschedule my class on the 15th"
+    },
+    {
+      "email_id": 8,
+      "received": "2026-12-10 08:01:00-05:00",
+      "sender": "linda.moore@example.com",
+      "body": "Never mind! My daughter can pick her up after all, so I'll be in class today. Sorry for the confusion! Linda",
+      "student": "Linda Moore (STU-01)",
+      "match": "exact email match",
+      "intent": [
+        "Takes back earlier request"
+      ],
+      "sessions": [
+        "Thu Dec 10, 10:00 AM with Andrés (SES-101)"
+      ],
+      "notice": [
+        "Thu Dec 10, 10:00 AM: 1 h 59 min from when the email arrived"
+      ],
+      "rules": [
+        "Takes back an earlier request"
+      ],
+      "change": [
+        "No change: keep the class, credits unchanged. Send a short confirmation before 10:00 AM."
+      ],
+      "credits": "3 (no change)",
+      "reschedules": "1 (no change)",
+      "paula_decides": [],
+      "route_to": [],
+      "watch": [
+        "Same sender as #1, #8: read together",
+        "Cancels the request in #1"
+      ],
+      "status": "ready",
+      "language": "en",
+      "evidence": "Never mind! ... I'll be in class today."
+    },
+    {
+      "email_id": 9,
+      "received": "2026-12-10 08:20:00-05:00",
+      "sender": "gfischer@example.com",
+      "body": "Also, the Zoom link last Wednesday didn't work and I sat there for 15 minutes. I'd like that class credited back. Gary",
+      "student": "Gary Fischer (STU-02)",
+      "match": "exact email match",
+      "intent": [
+        "Refund / credit-back request"
+      ],
+      "sessions": [
+        "Student wrote: \"the Zoom link last Wednesday didn't work\" (not a booked session)"
+      ],
+      "notice": [],
+      "rules": [
+        "Not in the policy: refund or tech problem"
+      ],
+      "change": [
+        "No change. Send to Mateo."
+      ],
+      "credits": "6 (no change)",
+      "reschedules": "2 (no change)",
+      "paula_decides": [],
+      "route_to": [
+        "Mateo"
+      ],
+      "watch": [
+        "Class not identified (\"the Zoom link last Wednesday didn't work\"): confirm the date with the student",
+        "Same sender as #2, #9: read together"
+      ],
+      "status": "ready",
+      "language": "en",
+      "evidence": "the Zoom link last Wednesday didn't work and I sat there for 15 minutes. I'd like that class credited back."
+    },
+    {
+      "email_id": 10,
+      "received": "2026-12-10 08:35:00-05:00",
+      "sender": "hbrooks@example.com",
+      "body": "Automatic reply: I'm out of the office until December 14 with limited access to email.",
+      "student": "Helen and Tom Brooks",
+      "match": "exact email match",
+      "intent": [
+        "Automatic reply (out of office)"
+      ],
+      "sessions": [],
+      "notice": [],
+      "rules": [
+        "Auto-replies are ignored (policy: ignore.auto_replies)"
+      ],
+      "change": [
+        "No change. No reply."
+      ],
+      "credits": "",
+      "reschedules": "",
+      "paula_decides": [],
+      "route_to": [],
+      "watch": [
+        "An out-of-office reply only fires when something emails this address. Check what was sent to them before this time (Front, Zoho workflows, credits function).",
+        "Same sender as #6, #10: read together"
+      ],
+      "status": "ignored",
+      "language": "en",
+      "evidence": "Automatic reply: I'm out of the office until December 14 with limited access to email."
+    }
+  ]
+}

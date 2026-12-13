@@ -1,0 +1,4 @@
+openai>=1.40
+pyyaml>=6
+streamlit>=1.40
+pytest>=8

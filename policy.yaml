@@ -1,0 +1,50 @@
+# Sol y Lengua scheduling policy, used by the Scheduling Inbox Assistant.
+#
+# Paula: this is the only file you need to change when a rule changes.
+# Edit a number or a yes/no, save, and run the assistant again.
+# The AI never sees this file. It only reads what the student is asking for;
+# these rules decide what happens.
+
+notice:
+  # A cancellation or reschedule needs at least this many hours' notice.
+  minimum_hours: 24
+  # Count the notice from when the student's email arrived (how Paula counts it),
+  # not from when Paula reads it. Options: email_received, now
+  count_from: email_received
+
+cancellation:
+  # A credit is taken when a class is booked.
+  on_time: return_credit        # 24+ hours' notice: the credit comes back
+  late: credit_used             # under 24 hours: the credit is used
+
+reschedule:
+  max_per_package: 2
+  # Under 24 hours' notice, a reschedule is treated as a late cancellation.
+  late: treat_as_late_cancellation
+  # Only offer slots with the student's own coach.
+  same_coach_only: true
+
+# Cases the policy doesn't settle. The assistant never decides these;
+# it prepares the facts and marks the card "Paula decides".
+paula_decides:
+  # Paula sometimes waives the 24-hour rule for illness or a family emergency.
+  late_notice_with_illness_or_family_reason: true
+  # Paula sometimes allows a third reschedule.
+  over_reschedule_limit: true
+  # Couple package with only one person attending: no written rule.
+  couple_one_person_attending: true
+  # Two students want the same slot. Paula's habit: first email wins.
+  slot_conflict: first_email_wins
+  # The sender's address doesn't match exactly one student.
+  sender_not_matched: true
+  # The credits on file don't add up with what the student says.
+  credit_mismatch: true
+
+# Requests that go to someone other than Paula.
+route_to:
+  refund_or_tech_problem: Mateo     # refunds and Zoom problems (Paula, discovery call)
+  sales_inquiry: Sales team         # trips, prices, new packages
+
+# Messages that need no action.
+ignore:
+  auto_replies: true

@@ -1,0 +1,7 @@
+student_id,name,email,package,package_type,credits_left,reschedules_used,coach
+STU-01,Linda Moore,linda.moore@example.com,20 classes,single,3,1,Andrés
+STU-02,Gary Fischer,gfischer@example.com,10 classes,single,6,2,Camila
+STU-03,Susan Patel,susanp@example.com,20 classes,single,1,0,Andrés
+STU-04,Robert Klein,rklein@example.com,10 classes,single,8,0,Lucía
+STU-05,Margaret O'Neil,moneil@example.com,20 classes,single,12,1,Camila
+STU-06,Helen and Tom Brooks,hbrooks@example.com,"Couple, 20 classes",couple,5,0,Lucía

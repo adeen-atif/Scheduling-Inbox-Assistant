@@ -1,0 +1,213 @@
+{
+  "_note": "Hand-written readings used ONLY to test the rules layer offline, without an API key. A real run uses OpenAI (assistant/reader.py).",
+  "1": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "reschedule",
+        "session_ids": [
+          "SES-101"
+        ],
+        "session_text": "my class today at 10",
+        "new_time": {
+          "date": "2026-12-15",
+          "time": "10:00",
+          "window_start": null,
+          "window_end": null,
+          "different_day": false
+        },
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": "granddaughter is sick",
+    "reason_category": "illness_or_family_emergency",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'cancel my class today at 10'; 'Could we do next Tuesday at 10 instead?'"
+  },
+  "2": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "reschedule",
+        "session_ids": [
+          "SES-201"
+        ],
+        "session_text": "my Monday class",
+        "new_time": {
+          "date": "2026-12-17",
+          "time": "10:00",
+          "window_start": null,
+          "window_end": null,
+          "different_day": false
+        },
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'move my Monday class to Thursday at 10 AM if Camila has it'"
+  },
+  "3": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "sales_inquiry",
+        "session_ids": [],
+        "session_text": "immersion in Oaxaca in March",
+        "new_time": null,
+        "question": "What would that look like, and how much?",
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": true,
+    "evidence": "'Friday's class is my last one'; 'immersion in Oaxaca in March'"
+  },
+  "4": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "cancel",
+        "session_ids": [
+          "SES-401",
+          "SES-402"
+        ],
+        "session_text": "all my classes for the next two weeks",
+        "new_time": null,
+        "question": null,
+        "only_one_of_couple_attending": false
+      },
+      {
+        "kind": "question_credits_left",
+        "session_ids": [],
+        "session_text": null,
+        "new_time": null,
+        "question": "how many classes I have left",
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": "travelling December 14 to 27",
+    "reason_category": "travel",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'cancel all my classes for the next two weeks'; 'how many classes I have left'"
+  },
+  "5": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "reschedule",
+        "session_ids": [
+          "SES-501"
+        ],
+        "session_text": "mi clase del martes a las 4",
+        "new_time": {
+          "date": null,
+          "time": null,
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-20",
+          "different_day": true
+        },
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "es",
+    "says_this_is_last_class": false,
+    "evidence": "'cambiar mi clase del martes a las 4 a otro día la próxima semana'"
+  },
+  "6": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "question_other",
+        "session_ids": [
+          "SES-601"
+        ],
+        "session_text": "next Thursday's class",
+        "new_time": null,
+        "question": "Can I still go on my own, and does it still use one of our credits?",
+        "only_one_of_couple_attending": true
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'Tom can't make next Thursday's class but I can'"
+  },
+  "7": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "reschedule",
+        "session_ids": [],
+        "session_text": "my class on the 15th",
+        "new_time": null,
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'reschedule my class on the 15th'"
+  },
+  "8": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "withdraw_earlier_request",
+        "session_ids": [
+          "SES-101"
+        ],
+        "session_text": "class today",
+        "new_time": null,
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'Never mind!'; 'I'll be in class today'"
+  },
+  "9": {
+    "is_auto_reply": false,
+    "requests": [
+      {
+        "kind": "refund_request",
+        "session_ids": [],
+        "session_text": "the Zoom link last Wednesday",
+        "new_time": null,
+        "question": null,
+        "only_one_of_couple_attending": false
+      }
+    ],
+    "reason": "Zoom link didn't work",
+    "reason_category": "tech_problem",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'the Zoom link last Wednesday didn't work'; 'I'd like that class credited back'"
+  },
+  "10": {
+    "is_auto_reply": true,
+    "requests": [],
+    "reason": null,
+    "reason_category": "none",
+    "language": "en",
+    "says_this_is_last_class": false,
+    "evidence": "'Automatic reply: I'm out of the office until December 14'"
+  }
+}
