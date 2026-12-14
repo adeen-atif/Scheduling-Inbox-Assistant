@@ -9,6 +9,9 @@ What the AI never sees or does:
   - other students' data (so it can't mix people up the way the old tool did)
   - the policy (the rules in policy.yaml decide what happens, in rules.py)
   - writing to Zoho, Retool or Front, or emailing anyone
+
+After the AI answers, check_reading() applies fixed checks in code, so a wrong pick
+(a session that isn't this student's, or a future class for a refund) never reaches Paula.
 """
 import json
 import os
@@ -76,11 +79,40 @@ Rules:
 - One email can hold several requests (e.g. cancel classes AND ask how many classes are left). List each one.
 - "Cancel X and do Y instead" is a reschedule of X to Y.
 - An email that takes back an earlier request ("never mind, I'll be in class") is withdraw_earlier_request.
+- Only use cancel when the sender clearly asks to cancel or says they won't attend.
+  Mentioning a class ("Friday's class is my last one", "I've loved my classes") is NOT a cancel.
 - A credit or refund request for a past class is refund_request; put the student's words in session_text.
+  A refund is always about a class that already happened: only use session IDs dated BEFORE the received date.
+  "Last Wednesday", "yesterday" and "last week" are past dates. If no booked session is in the past, return an empty list.
 - Questions about trips, prices or new packages are sales_inquiry.
 - Set only_one_of_couple_attending when one person of a couple says they will attend without the other.
 - evidence: short quotes from the email, nothing else.
 """
+
+# Request kinds that can only be about a class that already happened.
+PAST_ONLY_KINDS = {"refund_request"}
+
+
+def check_reading(out: dict, email: Email, student: Student | None) -> dict:
+    """Fixed checks on the AI's reading. The AI picks; this removes picks that can't be right
+    and records why, so the card can show it to Paula."""
+    warnings = []
+    starts = {s.session_id: s.start for s in student.sessions} if student else {}
+    for req in out.get("requests", []):
+        kept = []
+        for sid in req.get("session_ids", []):
+            if sid not in starts:
+                warnings.append(f"The AI picked {sid}, which isn't one of this student's classes: removed.")
+            elif req.get("kind") in PAST_ONLY_KINDS and starts[sid] > email.received:
+                warnings.append(
+                    f"Refund is for a past class, but {sid} is on {show_time(starts[sid])}, which hasn't happened yet: removed. "
+                    "The past class isn't in the booking record; check it in Zoho."
+                )
+            else:
+                kept.append(sid)
+        req["session_ids"] = kept
+    out["_warnings"] = warnings
+    return out
 
 
 def build_user_message(email: Email, student: Student | None) -> str:
@@ -132,7 +164,7 @@ class OpenAIReader:
         self.calls += 1
         out = json.loads(resp.choices[0].message.content)
         out["_usage"] = {"input_tokens": u.prompt_tokens, "output_tokens": u.completion_tokens, "cost_usd": round(cost, 6)}
-        return out
+        return check_reading(out, email, student)
 
 
 class FixtureReader:
@@ -147,4 +179,4 @@ class FixtureReader:
 
     def read(self, email: Email, student: Student | None) -> dict:
         self.calls += 1
-        return dict(self.readings[email.id])
+        return check_reading(json.loads(json.dumps(self.readings[email.id])), email, student)
